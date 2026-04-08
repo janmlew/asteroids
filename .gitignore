@@ -5,6 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
+uv.lock
+
+# Log file
+game_state.jsonl
 
 # Virtual environments
 .venv
