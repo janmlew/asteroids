@@ -51,7 +51,7 @@ def main():
                 if asteroid.collides_with(shot):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
         for each_drawable in drawable:
             each_drawable.draw(screen)
         pygame.display.flip()
